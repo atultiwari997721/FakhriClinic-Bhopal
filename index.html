@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fakhri Clinic | Dr. Shabbir Unani - Expert Unani & Ayurveda Care in Bhopal</title>
+    <meta name="description" content="Best Unani and Ayurveda Clinic in Bhopal. Fakhri Clinic offers specialized treatments for infertility, chronic diseases, and general wellness by Dr. Shabbir Hasan Tadbeer.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Montserrat for English, Yantramanav for Hindi -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Yantramanav:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="lang-hi">
+
+    <!-- Sticky Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text" data-i18n="header.title">फखरी क्लीनिक</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home" data-i18n="nav.home">मुख्य पृष्ठ</a>
+                <a href="#about" data-i18n="nav.about">हमारे बारे में</a>
+                <a href="#services" data-i18n="nav.services">उपचार और सेवाएं</a>
+                <a href="#contact" data-i18n="nav.contact">संपर्क करें</a>
+            </nav>
+            <div class="header-actions">
+                <button id="lang-toggle" class="lang-toggle-btn" aria-label="Toggle Language">
+                    <span class="lang-hi-label active">हिन्दी</span> / <span class="lang-en-label">English</span>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav">
+             <a href="#home" class="mobile-nav-link" data-i18n="nav.home">मुख्य पृष्ठ</a>
+             <a href="#about" class="mobile-nav-link" data-i18n="nav.about">हमारे बारे में</a>
+             <a href="#services" class="mobile-nav-link" data-i18n="nav.services">उपचार और सेवाएं</a>
+             <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">संपर्क करें</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-image">
+            <img src="images/hero_shabbir.png" alt="Fakhri Clinic Lobby">
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 data-i18n="hero.headline" class="hero-headline">डॉ. शब्बीर हसन तदबीर द्वारा विशेषज्ञ यूनानी और आयुर्वेद चिकित्सा।</h1>
+                <p data-i18n="hero.subheadline" class="hero-subheadline">भोपाल में आपकी स्वास्थ्य आवश्यकताओं के लिए समग्र और यूनानी चिकित्सा देखभाल।</p>
+                <div class="hero-buttons">
+                    <a href="#" id="hero-wa-btn" class="btn btn-primary" target="_blank">
+                        <!-- WhatsApp Icon -->
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" class="wa-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.487-1.761-1.663-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        <span data-i18n="hero.cta">व्हाट्सएप पर परामर्श करें</span>
+                    </a>
+                </div>
+            </div>
+            
+        </div>
+        
+        <!-- Doctor Grid Format Section -->
+        <div class="container doctor-grid-layout">
+            <!-- Doctor Photo Column -->
+            <div class="doctor-photo-col">
+                <img src="images/doctor_shabbir_3d_young.png" alt="Dr. Shabbir Hasan Tadbeer" class="doc-split-img">
+            </div>
+            
+            <!-- Doctor Biographies Column -->
+            <div class="doc-cards-wrapper">
+                <!-- Doctor 1 -->
+                <div class="doc-bio-card doc-male glass-card">
+                    <div class="doc-header">
+                        <div class="doc-name">
+                            <h3 data-i18n="hero.doc1.name">डॉ. शब्बीर हसन तदबीर</h3>
+                            <span class="doc-qual" data-i18n="hero.doc1.qual">यूनानी और आयुर्वेद विशेषज्ञ</span>
+                        </div>
+                    </div>
+                    <div class="doc-body">
+                        <p data-i18n="hero.doc1.about">वरिष्ठ यूनानी चिकित्सक, निःसंतानता उपचार, पुरानी बीमारियों और समग्र स्वास्थ्य प्रबंधन में विशेषज्ञ। वह मरीजों को परिवार की तरह स्नेहपूर्ण देखभाल प्रदान करते हैं।</p>
+                    </div>
+                    <div class="doc-footer">
+                         <a href="#" class="btn-wa-outline doc1-wa" target="_blank">
+                             <span data-i18n="hero.doc_chat">परामर्श करें</span>
+                         </a>
+                    </div>
+                </div>
+                
+                <!-- Doctor 2 (Specialty Card) -->
+                <div class="doc-bio-card doc-female glass-card">
+                    <div class="doc-img-container">
+                        <img src="images/fertility_mother.png" alt="Infertility Treatment" class="card-feature-img">
+                    </div>
+                    <div class="doc-header">
+                        <div class="doc-name">
+                            <h3 data-i18n="hero.doc2.name">निःसंतानता उपचार</h3>
+                            <span class="doc-qual" data-i18n="hero.doc2.qual">विशेषज्ञ सेवाएं</span>
+                        </div>
+                    </div>
+                    <div class="doc-body">
+                        <p data-i18n="hero.doc2.about">हर संतान की कहानी अद्वितीय होती है। हम यूनानी और आयुर्वेदिक पद्धतियों के माध्यम से सफल प्रजनन उपचार प्रदान करते हैं।</p>
+                    </div>
+                    <div class="doc-footer">
+                         <a href="#" class="btn-wa-outline doc2-wa" target="_blank">
+                             <span data-i18n="hero.doc_chat">परामर्श करें</span>
+                         </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diseases Ticker Section -->
+    <div class="ticker-wrapper">
+        <div class="ticker-track">
+            <!-- First Set -->
+            <div class="ticker-content">
+                <span class="ticker-item"><img src="images/infertility.png" alt="" class="ticker-icon"><span data-i18n="disses.d1">निःसंतानता (Infertility)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/diabetes.png" alt="" class="ticker-icon"><span data-i18n="disses.d2">मधुमेह (Diabetes)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/joint.png" alt="" class="ticker-icon"><span data-i18n="disses.d3">गठिया (Arthritis)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/skin.png" alt="" class="ticker-icon"><span data-i18n="disses.d4">त्वचा रोग (Skin Issues)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/joint.png" alt="" class="ticker-icon"><span data-i18n="disses.d5">जोड़ों का दर्द (Joint Pain)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/stomach.png" alt="" class="ticker-icon"><span data-i18n="disses.d6">पाचन संबंधी रोग (Digestive Issues)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/chronic.png" alt="" class="ticker-icon"><span data-i18n="disses.d7">पुराने रोग (Chronic Diseases)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/reproduction.png" alt="" class="ticker-icon"><span data-i18n="disses.d8">प्रजनन स्वास्थ्य (Reproduction)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/skin.png" alt="" class="ticker-icon"><span data-i18n="disses.d9">यौन स्वास्थ्य (Sexual Health)</span></span>
+                <span class="ticker-dot">•</span>
+            </div>
+            <!-- Duplicate for infinite scroll -->
+            <div class="ticker-content">
+                <span class="ticker-item"><img src="images/infertility.png" alt="" class="ticker-icon"><span data-i18n="disses.d1">निःसंतानता (Infertility)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/diabetes.png" alt="" class="ticker-icon"><span data-i18n="disses.d2">मधुमेह (Diabetes)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/joint.png" alt="" class="ticker-icon"><span data-i18n="disses.d3">गठिया (Arthritis)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/skin.png" alt="" class="ticker-icon"><span data-i18n="disses.d4">त्वचा रोग (Skin Issues)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/joint.png" alt="" class="ticker-icon"><span data-i18n="disses.d5">जोड़ों का दर्द (Joint Pain)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/stomach.png" alt="" class="ticker-icon"><span data-i18n="disses.d6">पाचन संबंधी रोग (Digestive Issues)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/chronic.png" alt="" class="ticker-icon"><span data-i18n="disses.d7">पुराने रोग (Chronic Diseases)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/reproduction.png" alt="" class="ticker-icon"><span data-i18n="disses.d8">प्रजनन स्वास्थ्य (Reproduction)</span></span>
+                <span class="ticker-dot">•</span>
+                <span class="ticker-item"><img src="images/skin.png" alt="" class="ticker-icon"><span data-i18n="disses.d9">यौन स्वास्थ्य (Sexual Health)</span></span>
+                <span class="ticker-dot">•</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="about.title">क्लीनिक के बारे में</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text glass-card">
+                    <p data-i18n="about.desc1">फखरी क्लीनिक जबलपुर में एक प्रतिष्ठित चिकित्सा सुविधा है जो प्राथमिक देखभाल सेवाओं की एक श्रृंखला प्रदान करने के लिए समर्पित है। हमारी टीम का नेतृत्व दो अत्यधिक अनुभवी सामान्य चिकित्सकों द्वारा किया जाता है। हमारा उद्देश्य सस्ती, सुलभ और उच्च गुणवत्ता वाली स्वास्थ्य सेवा प्रदान करना है।</p>
+                    <p data-i18n="about.desc2" class="mt-2">हमारा मानना ​​है कि स्वास्थ्य सिर्फ बीमारियों की अनुपस्थिति नहीं है, बल्कि शारीरिक, मानसिक और सामाजिक कल्याण की एक समग्र स्थिति है।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="services.title">उपचार और सेवाएं</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass-card">
+                    <div class="service-icon">🩺</div>
+                    <h3 data-i18n="services.s1.title">सामान्य स्वास्थ्य परामर्श</h3>
+                    <p data-i18n="services.s1.desc">सभी उम्र के मरीजों के लिए नियमित स्वास्थ्य जांच और प्राथमिक देखभाल।</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon">🌿</div>
+                    <h3 data-i18n="services.s2.title">आयुर्वेदिक आंतरिक चिकित्सा</h3>
+                    <p data-i18n="services.s2.desc">दीर्घकालिक कल्याण के लिए पारंपरिक और समग्र उपचार दृष्टिकोण।</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon">❤️</div>
+                    <h3 data-i18n="services.s3.title">जीर्ण रोग प्रबंधन</h3>
+                    <p data-i18n="services.s3.desc">मधुमेह, उच्च रक्तचाप और अन्य दीर्घकालिक स्थितियों के लिए विशेषज्ञ देखभाल।</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon">🧘‍♀️</div>
+                    <h3 data-i18n="services.s4.title">कल्याण और निवारक देखभाल</h3>
+                    <p data-i18n="services.s4.desc">रोग की रोकथाम और प्रतिरक्षा बढ़ाने के लिए आहार और जीवन शैली मार्गदर्शन।</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon"><img src="images/liver.png" alt="" style="width: 40px; height: 40px; object-fit: contain;"></div>
+                    <h3 data-i18n="services.s6.title">लीवर और किडनी</h3>
+                    <p data-i18n="services.s6.desc">जिगर और गुर्दे से संबंधित समस्याओं के लिए प्रभावी हर्बल उपचार।</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon"><img src="images/piles.png" alt="" style="width: 40px; height: 40px; object-fit: contain;"></div>
+                    <h3 data-i18n="services.s7.title">बवासीर उपचार (Piles)</h3>
+                    <p data-i18n="services.s7.desc">बिना ऑपरेशन के बवासीर और फिशर का सुरक्षित यूनानी प्रबंधन।</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon"><img src="images/wellness.png" alt="" style="width: 40px; height: 40px; object-fit: contain;"></div>
+                    <h3 data-i18n="services.s8.title">आयुर्वेदिक डिटॉक्स</h3>
+                    <p data-i18n="services.s8.desc">प्राकृतिक विधियों द्वारा शरीर की शुद्धि और ऊर्जा का पुनर्जन्म।</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="contact.title">संपर्क और स्थान</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info glass-card">
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h4 data-i18n="contact.address.title">स्थान</h4>
+                            <p data-i18n="contact.address.text">बसेडी बाग, पुलिस चौकी के पास, जानकी नगर, जबलपुर, मध्य प्रदेश</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div>
+                            <h4 data-i18n="contact.phone.title">फ़ोन</h4>
+                            <p>+91 92298 08829</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">🕒</div>
+                        <div>
+                            <h4 data-i18n="contact.hours.title">समय</h4>
+                            <p><strong data-i18n="contact.hours.days">सोम - बुध, शुक्र - रवि:</strong> <br>9:00 AM – 9:00 PM</p>
+                            <p class="text-danger"><strong data-i18n="contact.hours.closed">गुरुवार: बंद</strong></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map glass-card filter-grayscale">
+                    <!-- Google Maps Embed for Fakhri Clinic Bhopal -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3665.428810486337!2d77.3984667!3d23.2638636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c69d4d5be1f51%3A0xc018e62d5274e4fc!2sFakhri%20Clinic%20%7C%20Dr%20Shabbir%E2%80%99s%20Unani%20%7C%20Unani%20and%20Ayurveda%20Care%20or%20Centre%20in%20Bhopal!5e0!3m2!1sen!2sin!4v1772993262964!5m2!1sen!2sin" width="100%" height="300" style="border:0; border-radius: 10px; margin-bottom: 15px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <div style="text-align: center;">
+                        <a href="https://www.google.com/maps/place/Fakhri+Clinic+%7C+Dr+Shabbir%E2%80%99s+Unani+%7C+Unani+and+Ayurveda+Care+or+Centre+in+Bhopal/@23.2638636,77.3984667,17z/data=!3m1!4b1!4m6!3m5!1s0x397c69d4d5be1f51:0xc018e62d5274e4fc!8m2!3d23.2638636!4d77.3984667!16s%2Fg%2F11sbj_7vqr?entry=ttu" target="_blank" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.95rem;">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            <span data-i18n="contact.open_map">Open in Map</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2024 <span data-i18n="header.title">श्री साई क्लीनिक</span>. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="floating-wa" id="floating-wa" aria-label="WhatsApp Us" target="_blank">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.487-1.761-1.663-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span class="wa-text" data-i18n="hero.cta">अभी परामर्श करें</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

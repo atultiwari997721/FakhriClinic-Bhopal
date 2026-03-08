@@ -1,0 +1,127 @@
+const translations = {
+    hi: {
+        "header.title": "फखरी क्लीनिक",
+        "nav.home": "मुख्य पृष्ठ",
+        "nav.about": "क्लीनिक के बारे में",
+        "nav.services": "उपचार और सेवाएं",
+        "nav.contact": "संपर्क करें",
+        
+        "hero.headline": "डॉ. शब्बीर हसन तदबीर द्वारा विशेषज्ञ यूनानी और आयुर्वेद चिकित्सा।",
+        "hero.subheadline": "भोपाल में आपकी स्वास्थ्य आवश्यकताओं के लिए समग्र और यूनानी चिकित्सा देखभाल।",
+        "hero.cta": "व्हाट्सएप पर परामर्श करें",
+        
+        "hero.doc1.name": "डॉ. शब्बीर हसन तदबीर",
+        "hero.doc1.qual": "यूनानी और आयुर्वेद विशेषज्ञ",
+        "hero.doc1.about": "वरिष्ठ यूनानी चिकित्सक, निःसंतानता उपचार, पुरानी बीमारियों और समग्र स्वास्थ्य प्रबंधन में विशेषज्ञ। वह मरीजों को परिवार की तरह स्नेहपूर्ण देखभाल प्रदान करते हैं।",
+        
+        "hero.doc2.name": "निःसंतानता उपचार",
+        "hero.doc2.qual": "विशेषज्ञ सेवाएं",
+        "hero.doc2.about": "हर संतान की कहानी अद्वितीय होती है। हम यूनानी और आयुर्वेदिक पद्धतियों के माध्यम से सफल प्रजनन उपचार प्रदान करते हैं।",
+        
+        "hero.doc_chat": "डॉक्टर से बात करें",
+
+        "about.title": "क्लीनिक के बारे में",
+        "about.desc1": "फखरी क्लीनिक भोपाल में एक प्रतिष्ठित यूनानी और आयुर्वेद केंद्र है जो सस्ती और उच्च गुणवत्ता वाली स्वास्थ्य सेवा प्रदान करने के लिए समर्पित है।",
+        "about.desc2": "डॉ. शब्बीर के नेतृत्व में, हम आपके समग्र आध्यात्मिक और शारीरिक कल्याण के लिए प्रतिबद्ध हैं।",
+        
+        "services.title": "उपचार और सेवाएं",
+        "services.s1.title": "यूनानी परामर्श",
+        "services.s1.desc": "अनुभवी यूनानी डॉक्टरों द्वारा नाड़ी परीक्षण और समग्र उपचार।",
+        "services.s2.title": "निःसंतानता (Infertility)",
+        "services.s2.desc": "निःसंतानता के लिए प्राकृतिक और प्रभावी यूनानी उपचार पद्धतियां।",
+        "services.s3.title": "आयुर्वेदिक देखभाल",
+        "services.s3.desc": "पारंपरिक आयुर्वेदिक जड़ी-बूटियों के माध्यम से रोगों का जड़ से उपचार।",
+        "services.s4.title": "24/7 सुलभ देखभाल",
+        "services.s4.desc": "मरीजों की सेवा के लिए हमारा क्लीनिक 24 घंटे खुला रहता है।",
+        "services.s5.title": "परिवार चिकित्सा",
+        "services.s5.desc": "आपके पूरे परिवार के लिए स्नेहपूर्ण और दयालु चिकित्सा वातावरण।",
+        "services.s6.title": "लीवर और किडनी",
+        "services.s6.desc": "जिगर और गुर्दे से संबंधित समस्याओं के लिए प्रभावी हर्बल उपचार।",
+        "services.s7.title": "बवासीर उपचार (Piles)",
+        "services.s7.desc": "बिना ऑपरेशन के बवासीर और फिशर का सुरक्षित यूनानी प्रबंधन।",
+        "services.s8.title": "आयुर्वेदिक डिटॉक्स",
+        "services.s8.desc": "प्राकृतिक विधियों द्वारा शरीर की शुद्धि और ऊर्जा का पुनर्जन्म।",
+        
+        "disses.d1": "निःसंतानता (Infertility)",
+        "disses.d2": "मधुमेह (Diabetes)",
+        "disses.d3": "गठिया (Arthritis)",
+        "disses.d4": "त्वचा रोग (Skin Issues)",
+        "disses.d5": "जोड़ों का दर्द (Joint Pain)",
+        "disses.d6": "पाचन संबंधी रोग (Digestive Issues)",
+        "disses.d7": "पुराने रोग (Chronic Diseases)",
+        "disses.d8": "प्रजनन स्वास्थ्य (Reproduction)",
+        "disses.d9": "यौन स्वास्थ्य (Sexual Health)",
+
+        "contact.title": "संपर्क और स्थान",
+        "contact.address.title": "स्थान",
+        "contact.address.text": "पुराने सैफिया साइंस कॉलेज के सामने, काली बस्ती, पीर गेट एरिया, भोपाल, मध्य प्रदेश 462001",
+        "contact.phone.title": "फ़ोन",
+        "contact.hours.title": "समय",
+        "contact.hours.days": "सोम - रवि:",
+        "contact.hours.closed": "24 घंटे खुला",
+        "contact.open_map": "मैप में खोलें"
+    },
+    en: {
+        "header.title": "Fakhri Clinic",
+        "nav.home": "Home",
+        "nav.about": "About Clinic",
+        "nav.services": "Treatments & Services",
+        "nav.contact": "Contact Us",
+        
+        "hero.headline": "Expert Unani & Ayurveda Healthcare by Dr. Shabbir Hasan Tadbeer.",
+        "hero.subheadline": "Holistic and traditional medical care for all your health needs in Bhopal.",
+        "hero.cta": "Consult on WhatsApp",
+        
+        "hero.doc1.name": "Dr. Shabbir Hasan Tadbeer",
+        "hero.doc1.qual": "Unani & Ayurveda Specialist",
+        "hero.doc1.about": "Senior Unani Physician specializing in fertility treatments, chronic diseases, and overall health management with a humble and patient approach.",
+        
+        "hero.doc2.name": "Fertility Treatment",
+        "hero.doc2.qual": "Specialized Care",
+        "hero.doc2.about": "Every story of fertility is unique. We offer successful reproductive treatments through natural Unani and Ayurvedic traditions.",
+        
+        "hero.doc_chat": "Chat with Doctor",
+
+        "about.title": "About Clinic",
+        "about.desc1": "Fakhri Clinic is a reputed Unani and Ayurveda center in Bhopal dedicated to providing affordable and high-quality healthcare.",
+        "about.desc2": "Led by Dr. Shabbir, we are committed to your complete spiritual and physical well-being.",
+        
+        "services.title": "Treatments & Services",
+        "services.s1.title": "Unani Consultation",
+        "services.s1.desc": "Pulse diagnosis and holistic treatment by experienced Unani practitioners.",
+        "services.s2.title": "Infertility Care",
+        "services.s2.desc": "Natural and effective Unani treatment methods for infertility issues.",
+        "services.s3.title": "Ayurvedic Care",
+        "services.s3.desc": "Root-cause treatment of diseases through traditional Ayurvedic herbs.",
+        "services.s4.title": "24/7 Accessibility",
+        "services.s4.desc": "Our clinic remains open 24 hours to serve patients in need.",
+        "services.s5.title": "Family Medicine",
+        "services.s5.desc": "A warm and compassionate medical environment for your entire family.",
+        "services.s6.title": "Liver & Kidney Care",
+        "services.s6.desc": "Effective herbal treatments for liver and kidney-related conditions.",
+        "services.s7.title": "Piles & Anorectal Care",
+        "services.s7.desc": "Safe Unani management of piles and fissures without surgery.",
+        "services.s8.title": "Ayurvedic Detox",
+        "services.s8.desc": "Body purification and rejuvenation through traditional natural methods.",
+        
+        "disses.d1": "Infertility",
+        "disses.d2": "Diabetes",
+        "disses.d3": "Arthritis",
+        "disses.d4": "Skin Issues",
+        "disses.d5": "Joint Pain",
+        "disses.d6": "Digestive Issues",
+        "disses.d7": "Chronic Diseases",
+        "disses.d8": "Reproductive Health",
+        "disses.d9": "Sexual Health",
+        
+        "contact.title": "Contact & Location",
+        "contact.address.title": "Location",
+        "contact.address.text": "opp. Old Saifia Science College, Kali Basti, Peer Gate Area, Bhopal, Madhya Pradesh 462001",
+        "contact.phone.title": "Phone",
+        "contact.hours.title": "Hours",
+        "contact.hours.days": "Mon - Sun:",
+        "contact.hours.closed": "Open 24 Hours",
+        "contact.open_map": "Open in Map"
+    }
+};
+
